@@ -16,7 +16,7 @@ object ToolsHelper {
     }
 
     fun getSportImageUrl(sportId: String): String{
-        return "${BuildConfig.BASE_URL_PANTS_API}novels/${sportId}/image"
+        return "${BuildConfig.BASE_URL_PANTS_API}sports/${sportId}/image"
     }
 
     fun getProfilePhotoUrl(): String{

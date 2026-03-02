@@ -18,7 +18,6 @@ import retrofit2.http.Query
 
 
 interface SportApiService {
-
     // Ambil profile developer
     @GET("profile")
     suspend fun getProfile(): ResponseMessage<ResponseProfile?>
@@ -31,7 +30,7 @@ interface SportApiService {
 
     // Tambah sport
     @Multipart
-    @POST("sports")
+    @POST("/sports")
     suspend fun postSport(
         @Part("nama") nama: RequestBody,
         @Part("deskripsi") deskripsi: RequestBody,
@@ -49,7 +48,7 @@ interface SportApiService {
 
     // Update sport
     @Multipart
-    @PUT("sports/{sportId}")
+    @PUT("/sports/{sportId}")
     suspend fun putSport(
         @Path("sportId") sportId: String,
         @Part("nama") nama: RequestBody,
